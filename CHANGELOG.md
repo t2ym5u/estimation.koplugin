@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.16] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- Content: ten questions about copyrighted characters and works (Harry
+  Potter, Asterix, Tintin, Star Wars, The Little Prince, Tolkien) are
+  replaced in place by public-domain arts and literature ones (Carmen, The
+  Nutcracker, A Trip to the Moon, Jane Eyre, A Christmas Carol, the
+  Aeneid...). The question count is unchanged; a seeded or daily round may
+  draw different questions than before.
+
 ## [1.0.15] - 2026-12-09
 
 ### Changed
